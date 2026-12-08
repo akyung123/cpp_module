@@ -17,7 +17,7 @@ class Animal {
         // virtual 키워드
         // 부모 클래스에서 상속받을 클래스에서 재정의할 것으로 기대하고 정의해놓은 함수
         virtual std::string getType() const;
-        virtual void makeSound() const;
+        virtual void makeSound() const = 0;
 };
 
 

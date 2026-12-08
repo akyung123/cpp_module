@@ -1,7 +1,7 @@
 #include "WrongCat.hpp"
 #include <iostream>
 
-WrongCat::WrongCat() {
+WrongCat::WrongCat() : WrongAnimal("WrongCat") {
     std::cout << "[WrongCat]: Default construcotr called!" << std::endl;
 }
 

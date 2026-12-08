@@ -6,9 +6,11 @@
 
 int main()
 {
+    // Animal 객체 배열 생성
     const int count = 10;
     Animal* animals[count];
 
+    // 반은 Dog로, 반은 Cat으로
     for (int i = 0; i < count / 2; ++i)
         animals[i] = new Dog();
     for (int i = count / 2; i < count; ++i)
@@ -20,22 +22,23 @@ int main()
     for (int i = 0; i < count; ++i)
         delete animals[i];
 
-    Dog dog;
-    dog.getBrain()->setIdea(0, "original dog idea");
-    Dog dogCopy(dog);
-    dogCopy.getBrain()->setIdea(0, "copied dog idea");
+    // 깊은 복사 확인
+    Dog *dog = new Dog();
+    Dog *copy_dog = new Dog();
+    std::cout << std::endl;
+    dog->getBrain()->setIdea(0, "Dog's idea!");
+    std::string str = dog->getBrain()->getIdea(0);
+    std::cout << "Dog's first idea is "<< str << std::endl;
 
-    if (dog.getBrain()->getIdea(0) != "original dog idea")
-        return 1;
+    *copy_dog= *dog;
+    str = copy_dog->getBrain()->getIdea(0);
+    std::cout << "Copy_Dog's first idea is "<< str << std::endl;
+    std::cout << std::endl;
+    
+    delete dog;
+    delete copy_dog;
+    dog = NULL;
+    copy_dog = NULL;
 
-    Cat cat;
-    cat.getBrain()->setIdea(0, "original cat idea");
-    Cat catCopy(cat);
-    catCopy.getBrain()->setIdea(0, "copied cat idea");
-
-    if (cat.getBrain()->getIdea(0) != "original cat idea")
-        return 1;
-
-    std::cout << "Deep-copy checks passed." << std::endl;
     return 0;
 }

@@ -6,3 +6,7 @@
 
 ## Resources
 
+https://en.cppreference.com/cpp/language/rule_of_three
+
+
+깊은 복사랑 얕은 복사가 뭐가 다르지?

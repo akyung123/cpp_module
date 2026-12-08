@@ -1,12 +1,15 @@
-NAME = zombie
+NAME = animal
 CPP = c++
 CPPFLAGS = -Wall -Wextra -Werror -std=c++98
 INCLUDE = -I./include
 
 SRCS = 	src/main.cpp \
-		src/Zombie.cpp \
-		src/newZombie.cpp \
-		src/randomChump.cpp
+		src/Animal.cpp \
+		src/Cat.cpp \
+		src/Dog.cpp \
+		src/WrongAnimal.cpp \
+		src/WrongCat.cpp \
+		src/Brain.cpp
 
 OBJS = $(SRCS:.cpp=.o)
 

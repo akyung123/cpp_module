@@ -1,12 +1,12 @@
-NAME = zombie
+NAME = FragTrap
 CPP = c++
 CPPFLAGS = -Wall -Wextra -Werror -std=c++98
 INCLUDE = -I./include
 
 SRCS = 	src/main.cpp \
-		src/Zombie.cpp \
-		src/newZombie.cpp \
-		src/randomChump.cpp
+		src/ClapTrap.cpp \
+		src/ScavTrap.cpp \
+		src/FragTrap.cpp \
 
 OBJS = $(SRCS:.cpp=.o)
 
